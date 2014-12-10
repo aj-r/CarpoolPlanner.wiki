@@ -20,6 +20,4 @@ The web app is currently deployed on a Linux server, and it is running on ASP.NE
 
 # Issue Tracking
 
-Try to let other people know what you are doing so multiple people don't work on the same thing.
-
-Currently mt feature/bug tracking system is entirely contained in TODO.txt. Now that I have moved the repo to GitHub, I plan on switching to GitHub's issue tracking system instead. For now, if you are looking for things to work on, look in TODO.txt. If you have a new feature idea or found a new bug, create an issue in GitHub (don't add to TODO.txt).
+Try to let other people know what you are doing so multiple people don't work on the same thing. If you are working on an issue, assign it to yourself. Otherwise, create a new issue for what you are working on.
