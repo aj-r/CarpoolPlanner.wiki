@@ -4,11 +4,9 @@ Welcome to the CarpoolPlanner wiki!
 
 To start working on CarpoolPlanner, you will need a few things:
 
-First, you need to clone this repository as well as my Rest and TextNow.Net repositories.
+First, you need to clone this repository as well as my Rest repository.
 
 Second, you need a [[database|How-to-create-a-database]].
-
-Third, read the [[configurations|Build-Configurations]] page to make sure you are building with the correct configuration. Basically, use the Debug configuration.
 
 To run the web app, simply build and run the CarpoolPlanner project. You may need to have IIS installed on your computer as CarpoolPlanner uses IIS Express by default.
 
